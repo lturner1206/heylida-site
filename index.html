@@ -1,21 +1,130 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HeyLida: the planner that knows your day</title><meta name="description" content="HeyLida, the planner that knows your day.">
-<style>
-:root{--ink:#1C1C1E;--muted:#636368;--accent:#C4481B;--canvas:#FDF0E9;--card:#fff}
-@media (prefers-color-scheme:dark){:root{--ink:#F2F2F7;--muted:#A1A1A6;--accent:#FF8A5C;--canvas:#1C1C1E;--card:#2C2C2E}}
-body{margin:0;background:var(--canvas);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-main{max-width:720px;margin:0 auto;padding:32px 20px 64px}
-nav{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:28px;font-size:15px}
-a{color:var(--accent)} h1{font-size:34px;line-height:1.2} h2{margin-top:32px;font-size:22px}
-table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden;font-size:15px}
-th,td{text-align:left;padding:10px 12px;border-bottom:1px solid rgba(128,128,128,.2)} em{color:var(--muted)}
-footer{margin-top:48px;color:var(--muted);font-size:14px}
-</style></head><body><main>
-<nav><a href="/">HeyLida</a><a href="/support">Support</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav>
-<h1>HeyLida</h1>
-<p><strong>The planner that knows your day.</strong> Lida brings your calendar, to-dos, family and home together in one calm place, and learns your routine so you don't have to keep it all in your head.</p>
-<ul><li>Your day, sorted: Today, Upcoming and Handle it</li><li>Share your Home: groceries, chores, bills, kids and pets</li><li>Snap a flyer and get the dates</li><li>Private by design: Face ID lock, no ads, never sold</li></ul>
-<p><em>Coming soon to the App Store. Invite-only for now.</em></p>
-<footer>© 2026 HeyLida · <a href="mailto:hello@heylida.com">hello@heylida.com</a></footer>
-</main></body></html>
+<title>HeyLida: the planner that knows your day</title>
+<meta name="description" content="HeyLida brings your calendar, to-dos, family and home together in one calm place, and learns your routine.">
+<meta name="theme-color" content="#FFB07C">
+<meta property="og:title" content="HeyLida: the planner that knows your day"><meta property="og:description" content="HeyLida brings your calendar, to-dos, family and home together in one calm place, and learns your routine.">
+<meta property="og:image" content="https://heylida.com/img/icon.png"><meta property="og:url" content="https://heylida.com/">
+<link rel="icon" href="/img/favicon.png"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head><body>
+<header><div class="wrap">
+<a class="brand" href="/"><img src="/img/icon.png" alt=""><span>HeyLida</span></a>
+<nav><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav>
+</div></header>
+<main>
+<div class="hero">
+<span class="spark" style="left:6%;top:14%" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24"><path d="M12 0c1 6 4 11 12 12-8 1-11 6-12 12-1-6-4-11-12-12 8-1 11-6 12-12z" fill="currentColor"/></svg></span><span class="spark" style="left:44%;top:9%" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M12 0c1 6 4 11 12 12-8 1-11 6-12 12-1-6-4-11-12-12 8-1 11-6 12-12z" fill="currentColor"/></svg></span><span class="spark" style="right:5%;top:22%" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M12 0c1 6 4 11 12 12-8 1-11 6-12 12-1-6-4-11-12-12 8-1 11-6 12-12z" fill="currentColor"/></svg></span><span class="spark" style="right:40%;bottom:10%" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M12 0c1 6 4 11 12 12-8 1-11 6-12 12-1-6-4-11-12-12 8-1 11-6 12-12z" fill="currentColor"/></svg></span>
+<div class="wrap">
+<div>
+<h1>The planner that knows your day.</h1>
+<p class="lede">Meet Lida. She brings your calendar, to-dos, family and home into one calm place, and learns your routine so you don’t have to keep it all in your head.</p>
+<span class="btn dark"><span><small>Coming soon on the</small>App Store</span></span>
+<p class="note">Invite-only for now. New members get 10 days of everything free.</p>
+</div>
+<div class="phone" aria-hidden="true"><div class="screen">
+<div class="island"></div>
+<div class="scr-top">
+<div class="hello"><div class="av"><img class="toon" src="/img/toons/calendar.svg" width="34" height="34" alt=""></div><div><small>Good morning · Wed, Dec 16</small><b>Alex</b></div></div>
+<div class="seg"><span>Today</span><span>Upcoming</span><span>Handle it</span></div>
+</div>
+<div class="bubbles"><div class="bub"><i><img class="toon" src="/img/toons/house.svg" width="30" height="30" alt=""></i>Home</div><div class="bub"><i><img class="toon" src="/img/toons/hearts.svg" width="30" height="30" alt=""></i>Us</div><div class="bub"><i><img class="toon" src="/img/toons/dumbbell.svg" width="30" height="30" alt=""></i>Gym</div><div class="bub"><i><img class="toon" src="/img/toons/pill.svg" width="30" height="30" alt=""></i>Meds</div></div>
+<div class="card scr-card"><h4><img class="toon" src="/img/toons/sparkles.svg" width="18" height="18" alt=""> Lida’s note</h4>A light day. Leave by 8:10 for work, and the dentist is at 4.</div>
+<div class="card scr-card"><h4><img class="toon" src="/img/toons/clipboard.svg" width="18" height="18" alt=""> Today</h4>
+<div class="row"><span class="chk on"></span><s>Pack Mia’s lunch</s></div>
+<div class="row"><span class="chk"></span>Team stand-up<em>9:00</em></div>
+<div class="row"><span class="chk"></span>Dentist<em>4:00</em></div>
+<div class="row"><span class="chk"></span>Pick up groceries</div>
+</div>
+<div class="forget"><img src="/img/icon.png" alt="">Before I Forget…<i></i></div>
+</div></div>
+</div></div>
+
+<section><div class="wrap">
+<p class="kicker">Everything in one place</p>
+<h2 class="big">Calm, cute and actually helpful.</h2>
+<p class="sub">HeyLida does the remembering, so your day feels lighter.</p>
+<div class="grid"><div class="card feat"><img class="toon" src="/img/toons/calendar.svg" width="64" height="64" alt=""><h3>Your day, sorted</h3><p>Today, Upcoming and Handle it show what matters now, what’s next and what needs doing.</p></div><div class="card feat"><img class="toon" src="/img/toons/notepad.svg" width="64" height="64" alt=""><h3>Before I Forget</h3><p>Type it, say it or snap it. Lida turns it into a plan, a reminder or a list.</p></div><div class="card feat"><img class="toon" src="/img/toons/house.svg" width="64" height="64" alt=""><h3>Share your Home</h3><p>Groceries, chores, bills, kids, pets and birthdays, shared with the people you live with.</p></div><div class="card feat"><img class="toon" src="/img/toons/sparkles.svg" width="64" height="64" alt=""><h3>Snap a flyer</h3><p>Point at a school flyer or schedule and the dates land in your calendar.</p></div><div class="card feat"><img class="toon" src="/img/toons/pill.svg" width="64" height="64" alt=""><h3>Meds and vitamins</h3><p>Gentle reminders for pills, vitamins and shots, and a record of what you took.</p></div><div class="card feat"><img class="toon" src="/img/toons/job.svg" width="64" height="64" alt=""><h3>Spaces for everything</h3><p>Work, School, Gym, Us and more. Each part of life gets its own calm space, with get-ready alarms and real drive times.</p></div></div>
+</div></section>
+
+<section class="tint"><div class="wrap duo">
+<div>
+<p class="kicker">Gym</p>
+<h2 class="big">A personal trainer’s notebook, without the notebook.</h2>
+<p class="sub" style="margin:0">Log every set in a tap, rest without unlocking your phone, and watch yourself get stronger.</p>
+<ul class="points">
+<li><img class="toon" src="/img/toons/dumbbell.svg" width="40" height="40" alt=""><div><b>Sets in a tap</b><span>Each set shows what you did last time. Tap it to copy, or ↺ Same as last time to log them all.</span></div></li>
+<li><img class="toon" src="/img/toons/clock.svg" width="40" height="40" alt=""><div><b>Rest on your lock screen</b><span>A rest timer starts after every set and counts down on your lock screen and in the Dynamic Island.</span></div></li>
+<li><img class="toon" src="/img/toons/chart.svg" width="40" height="40" alt=""><div><b>Personal bests</b><span>A chart for every exercise shows your best set climbing over time.</span></div></li>
+<li><img class="toon" src="/img/toons/scale.svg" width="40" height="40" alt=""><div><b>Apple Health built in</b><span>Steps, calories, sleep and weigh-ins fill in by themselves from your iPhone, Apple Watch or smart scale.</span></div></li>
+<li><img class="toon" src="/img/toons/bowl.svg" width="40" height="40" alt=""><div><b>Meals and protein</b><span>Log meals, see your protein for the day, and plan the week’s dinners from your recipes.</span></div></li>
+<li><img class="toon" src="/img/toons/bottle.svg" width="40" height="40" alt=""><div><b>Supplements and rest days</b><span>Reminders for vitamins and shots, and a nudge to rest after five training days in a row.</span></div></li>
+</ul>
+</div>
+<div class="phone" aria-hidden="true"><div class="screen">
+<div class="island"></div>
+<div class="scr-top"><div class="hello"><div class="av"><img class="toon" src="/img/toons/dumbbell.svg" width="34" height="34" alt=""></div><div><small>Push day · Week 6</small><b>Gym</b></div></div></div>
+<div class="rings"><div class="ring"><svg width="54" height="54" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" fill="none" stroke="#FF781F" stroke-opacity=".18" stroke-width="4"/><circle cx="18" cy="18" r="15" fill="none" stroke="#FF781F" stroke-width="4" stroke-linecap="round" stroke-dasharray="77.244 100" transform="rotate(-90 18 18)"/><text x="18" y="21" text-anchor="middle" font-size="8" font-weight="700" fill="#2B1D1F">8.2k</text></svg>Steps</div><div class="ring"><svg width="54" height="54" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" fill="none" stroke="#4DB68A" stroke-opacity=".18" stroke-width="4"/><circle cx="18" cy="18" r="15" fill="none" stroke="#4DB68A" stroke-width="4" stroke-linecap="round" stroke-dasharray="60.288 100" transform="rotate(-90 18 18)"/><text x="18" y="21" text-anchor="middle" font-size="8" font-weight="700" fill="#2B1D1F">96g</text></svg>Protein</div><div class="ring"><svg width="54" height="54" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" fill="none" stroke="#7A6BD8" stroke-opacity=".18" stroke-width="4"/><circle cx="18" cy="18" r="15" fill="none" stroke="#7A6BD8" stroke-width="4" stroke-linecap="round" stroke-dasharray="84.78 100" transform="rotate(-90 18 18)"/><text x="18" y="21" text-anchor="middle" font-size="8" font-weight="700" fill="#2B1D1F">7h</text></svg>Sleep</div></div>
+<div class="card scr-card ex"><h4>Bench press <small>Best 155 × 5</small></h4>
+<div class="set done"><span class="n">1</span><span>135 × 8</span><span class="was">last 135 × 8</span><span class="chk on"></span></div>
+<div class="set done"><span class="n">2</span><span>145 × 6</span><span class="was">last 140 × 6</span><span class="chk on"></span></div>
+<div class="set"><span class="n">3</span><span>145 × 6</span><span class="was">last 140 × 5</span><span class="chk"></span></div>
+</div>
+<div class="rest"><img class="toon" src="/img/toons/clock.svg" width="26" height="26" alt=""><div><small style="opacity:.7">Rest</small><br><b>1:12</b></div><i>+30s</i><i style="margin-left:0">Skip</i></div>
+<div class="card scr-card ex"><h4>Incline dumbbell press <small>3 sets</small></h4>
+<div class="set"><span class="n">1</span><span>50 × 10</span><span class="was">last 50 × 10</span><span class="chk"></span></div>
+</div>
+<div style="height:6px"></div>
+</div></div>
+</div></section>
+
+<section class="us-tint"><div class="wrap duo flip">
+<div>
+<p class="kicker">Us</p>
+<h2 class="big">A little space for the two of you.</h2>
+<p class="sub" style="margin:0">Your plans together, your special days and date nights, shared between your two phones, even from different cities.</p>
+<ul class="points">
+<li><img class="toon" src="/img/toons/calendar.svg" width="40" height="40" alt=""><div><b>Your plans together</b><span>Coming up shows your dates and plans by day, with the time and place. Say I’m in to a date night and it lands on your calendar.</span></div></li>
+<li><img class="toon" src="/img/toons/ring.svg" width="40" height="40" alt=""><div><b>Countdowns to your days</b><span>Anniversaries and birthdays count down, and a week before, Lida nudges you with gift ideas.</span></div></li>
+<li><img class="toon" src="/img/toons/party.svg" width="40" height="40" alt=""><div><b>Date night, planned</b><span>Pick In, Out or Surprise and Lida plans the whole night in order, food included. Keep the parts you like and shuffle the rest.</span></div></li>
+<li><img class="toon" src="/img/toons/hearts.svg" width="40" height="40" alt=""><div><b>Things we love</b><span>You each add what you love. Anything you both love gets a 💞 and shapes date nights and gifts.</span></div></li>
+<li><img class="toon" src="/img/toons/notepad.svg" width="40" height="40" alt=""><div><b>Notes and invites</b><span>Send a love note or a date-night invite. They arrive as a card your person can answer in a tap.</span></div></li>
+<li><img class="toon" src="/img/toons/gift.svg" width="40" height="40" alt=""><div><b>Likes, for asking only</b><span>Your person can’t browse your list, but can ask Lida, “What flowers does Sam like?” The asking is the sweet part.</span></div></li>
+</ul>
+</div>
+<div class="phone" aria-hidden="true"><div class="screen">
+<div class="island"></div>
+<div class="scr-top" style="background:linear-gradient(180deg,#FBD5DC,var(--canvas))"><div class="hello"><div class="av"><img class="toon" src="/img/toons/hearts.svg" width="34" height="34" alt=""></div><div><small>Sam & Jordan</small><b>Us</b></div></div></div>
+<div class="count"><small>Our anniversary</small><b>12 days</b><small>Sat, Dec 28 · 3 years</small></div>
+<div class="card scr-card"><h4><img class="toon" src="/img/toons/calendar.svg" width="18" height="18" alt=""> Coming up</h4>
+<div class="row">Dinner at Lucia’s<em>Fri 7:00</em></div>
+<div class="row">Jordan’s birthday<em>Jan 9</em></div>
+</div>
+<div class="card scr-card plan"><h4><img class="toon" src="/img/toons/party.svg" width="18" height="18" alt=""> Date night</h4>
+<div class="pills"><span class="on">In</span><span>Out</span><span>Surprise</span></div>
+<div class="row"><b>Dinner</b>Homemade tacos 💞</div>
+<div class="row"><b>Then</b>Movie night, blanket fort</div>
+<div class="row"><b>After</b>Brownies à la mode</div>
+<span class="btn pink">Send invite</span>
+</div>
+<div class="card scr-card"><h4><img class="toon" src="/img/toons/hearts.svg" width="18" height="18" alt=""> Things we love</h4><div class="loves"><span>Tacos 💞</span><span>Hiking 💞</span><span>Sunflowers</span><span>Board games 💞</span></div></div>
+<div style="height:6px"></div>
+</div></div>
+</div></section>
+
+<section class="band"><div class="wrap privacy">
+<div class="lock"><img class="toon" src="/img/toons/lock.svg" width="76" height="76" alt=""></div>
+<div><p class="kicker">Private by design</p><h2 class="big">Your planner lives on your phone.</h2>
+<ul class="ticks"><li>Lock the app or any Space with Face ID</li><li>No ads, ever</li><li>We never sell your data</li><li>Backups are optional and yours to delete</li></ul>
+<p style="margin:18px 0 0"><a href="/privacy/">Read our privacy policy →</a></p></div>
+</div></section>
+
+<section class="cta"><div class="wrap">
+<img class="big" src="/img/icon.png" alt="HeyLida app icon">
+<h2 class="big">Coming soon to iPhone.</h2>
+<p class="sub" style="margin:0 auto 26px">Questions, ideas or want an invite? We’d love to hear from you.</p>
+<a class="btn" href="mailto:hello@heylida.com">Email hello@heylida.com</a>
+</div></section></main>
+<footer><div class="wrap"><img src="/img/icon.png" alt=""><span>© 2026 HeyLida · Made with care in Georgia</span>
+<nav><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="mailto:hello@heylida.com">hello@heylida.com</a></nav></div></footer>
+</body></html>
