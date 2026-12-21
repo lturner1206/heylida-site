@@ -63,6 +63,11 @@ h2.big{font-size:clamp(30px,4vw,42px);line-height:1.1;letter-spacing:-.8px;margi
 .feat .toon{display:block;margin-bottom:10px}
 .feat h3{margin:0 0 6px;font-size:19px;letter-spacing:-.2px}
 .feat p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.5}
+/* A card left alone on the last row fills it, icon beside the words. */
+.grid .feat:last-child:nth-child(3n+1){grid-column:1/-1;display:grid;grid-template-columns:auto 1fr;column-gap:22px;align-items:center}
+.grid .feat:last-child:nth-child(3n+1) .toon{grid-row:span 2;margin:0}
+.grid .feat:last-child:nth-child(3n+1) h3{align-self:end}
+.grid .feat:last-child:nth-child(3n+1) p{align-self:start}
 .band{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .privacy{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center}
 .lock{width:120px;height:120px;border-radius:32px;background:linear-gradient(180deg,var(--peach),var(--coral));display:grid;place-items:center;box-shadow:0 12px 30px rgba(196,72,27,.25)}
@@ -206,6 +211,7 @@ footer nav a{font-size:14px;color:var(--muted);padding:4px 8px}
 }
 @media (max-width:540px){
   .grid{grid-template-columns:1fr}
+  .grid .feat:last-child:nth-child(3n+1){display:block} .grid .feat:last-child:nth-child(3n+1) .toon{margin-bottom:10px}
   nav a{padding:6px 9px;font-size:14px}
   header .brand span{display:none}
   section{padding:56px 0}
